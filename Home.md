@@ -1,1 +1,1 @@
-Welcome to the Ind wiki!
+Описание мер и аналитик доступных в OLAP кубе
